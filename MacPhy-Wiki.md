@@ -1,0 +1,5 @@
+# Not much to see here.
+
+The goals of this project are to allow simple auditing, location, and access controls for the physical layer of many types of networks.  The goal isn't specifically to watch for ARP requests and flag them much like other solutions.  Instead the goal is to create a wide collection of physical layer information so detailed and vast that you can do everything from map out your home or work network to see which port on which switch a self-registered machine is to putting an all-points bulletin to help locate missing or stolen hardware where changes to the physical layer are difficult.
+
+Ideally this notification and response aware software will help network designers and administrators approve and upgrade security access as well as get alerts about hardware on the network that has been flagged in some way.  Being able to approve connections using a hackable, but not easily persisted unique identifier, will help hotspot owners keep on top of who's using their network and get feedback on usage.
